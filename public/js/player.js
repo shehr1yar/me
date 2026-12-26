@@ -20,14 +20,15 @@
 
   const style = document.createElement('style');
   style.textContent = `
-    #mp-btn,#mp{position:fixed;bottom:20px;z-index:5;background:#000c;border:1px solid #ffffff24;box-shadow:0 0 40px #ffffff14;color:#fff}
-    #mp-btn{left:20px;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;border:2px solid #5e5e5e;box-shadow:0 0 16px #fff6}
-    #mp{left:78px;width:270px;max-width:calc(100% - 98px);padding:16px 18px;border-radius:18px;text-align:left;transform-origin:left bottom;transition:opacity .25s,scale .25s,visibility .25s}
+    #mp-btn,#mp{position:fixed;z-index:5;background:#000c;border:1px solid #ffffff24;box-shadow:0 0 40px #ffffff14;color:#fff}
+    #mp-btn{bottom:20px;left:20px;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;border:2px solid #5e5e5e;box-shadow:0 0 16px #fff6}
+    #mp{bottom:68px;left:20px;width:270px;max-width:calc(100% - 40px);padding:16px 18px;border-radius:18px;text-align:left;transform-origin:left bottom;transition:opacity .25s,scale .25s,visibility .25s}
     #mp:not(.open){opacity:0;scale:.7;visibility:hidden}
     body:not(.go) #mp-btn,body:not(.go) #mp{display:none}
     #mp-btn,#mp button,#mp input{cursor:url("cursor/Link.cur"),pointer}
     #mp button{border:0;background:none;color:#fff;display:grid;place-items:center}
-    #mp svg,#mp-btn svg{width:20px;height:20px;fill:currentColor}
+    #mp svg{width:20px;height:20px;fill:currentColor}
+    #mp-btn svg{width:17px;height:17px;fill:currentColor}
     .mp-head{display:flex;align-items:center;gap:12px;padding-bottom:12px;border-bottom:1px solid #ffffff24}
     .mp-head img{width:40px;height:40px;border-radius:8px;object-fit:cover}
     .mp-head div{min-width:0}
