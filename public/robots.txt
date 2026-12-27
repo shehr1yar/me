@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shehr1yar.web.app/sitemap.xml
