@@ -17,7 +17,7 @@
   const button = document.createElement('button');
   button.id = 'enter';
   button.type = 'button';
-  button.innerHTML = '<span>click to enter...</span>';
+  button.innerHTML = '<span data-nosnippet>click to enter...</span>';
   document.body.append(button);
 
   button.onclick = () => {

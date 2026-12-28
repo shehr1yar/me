@@ -26,7 +26,12 @@
   card.rel = 'noopener noreferrer';
   card.href = `https://discord.com/users/${ID}`;
   card.innerHTML = '<span class="dc-av"><img alt=""><i></i></span><span class="dc-text"><b></b><span></span><span></span></span><img class="dc-art" alt="" hidden>';
-  document.querySelector('.stack').append(card);
+  // wrapper keeps the status out of Google's preview text
+  const wrap = document.createElement('div');
+  wrap.setAttribute('data-nosnippet', '');
+  wrap.style.display = 'contents';
+  wrap.append(card);
+  document.querySelector('.stack').append(wrap);
 
   const [avatar, art] = card.querySelectorAll('img');
   const dot = card.querySelector('i');

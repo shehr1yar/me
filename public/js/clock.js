@@ -11,6 +11,7 @@
 
   const el = document.createElement('div');
   el.id = 'clock';
+  el.setAttribute('data-nosnippet', '');
   el.innerHTML = '<b></b> PKT';
   document.body.append(el);
 
